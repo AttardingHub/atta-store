@@ -4,11 +4,13 @@ Thumbs.db
 desktop.ini
 *.log
 
-# Secrets / Local env
+# Secrets / Local env / Private business data (never publish to Public repo)
 .env
 .env.local
 *.key
 *.pem
+fornecedores/
+planilhas/
 
 # Dependencies / Build
 node_modules/
