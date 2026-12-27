@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATTA — Moda Masculina & Unissex | Bonés e Essenciais</title>
+  <meta name="description" content="ATTA — Peças essenciais minimalistas de alta qualidade. Bonés e roupas masculinas/unissex com design limpo e caimento impecável." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="identidade-visual/logo-badge.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Demo Notice Pill -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span><strong>FRETE GRÁTIS</strong> acima de R$ 149</span>
+      <span class="dot">•</span>
+      <span><strong>LEVE 2+ BONÉS</strong> com desconto automático</span>
+      <span class="dot">•</span>
+      <span><strong>5% OFF</strong> no Pix</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <a href="#topo" class="brand-logo" aria-label="ATTA Início">
+        <img src="identidade-visual/logo-wordmark.svg" alt="ATTA" class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#catalogo" data-filter-link="todos">Coleção</a>
+        <a href="#catalogo" data-filter-link="roupas">Camisas</a>
+        <a href="#catalogo" data-filter-link="bones">Bonés</a>
+        <a href="#sobre">A Marca</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="demo-tag" title="Loja protótipo com produtos fictícios">PROTÓTIPO</span>
+        <button class="icon-btn cart-btn" id="openCartBtn" aria-label="Abrir sacola">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-split">
+      <div class="hero-content">
+        <span class="eyebrow">DROP 01 • MODA MASCULINA</span>
+        <h1>Menos excesso.<br />Mais presença.</h1>
+        <p>Roupas masculinas e acessórios essenciais em algodão premium — design limpo e caimento impecável para o dia a dia.</p>
+        <div class="hero-ctas">
+          <a href="#catalogo" class="btn btn-light">Ver Peças de Teste</a>
+          <a href="#sobre" class="btn btn-outline-light">Sobre a ATTA</a>
+        </div>
+      </div>
+      <div class="hero-showcase hero-showcase-2">
+        <div class="hero-card">
+          <img src="assets/camiseta-offwhite.jpg" alt="Camiseta ATTA Heavy Oversized Off-White" />
+          <span class="hero-card-label">Camisa Heavy Oversized</span>
+        </div>
+        <div class="hero-card">
+          <img src="assets/bone-preto.jpg" alt="Boné ATTA Essential Preto" />
+          <span class="hero-card-label">Boné Essential Preto</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="1" y="3" width="15" height="13"></rect>
+          <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+          <circle cx="5.5" cy="18.5" r="2.5"></circle>
+          <circle cx="18.5" cy="18.5" r="2.5"></circle>
+        </svg>
+        <div>
+          <strong>Envio em 24h úteis</strong>
+          <span>Estoque pronto no Brasil</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+          <path d="M2 17l10 5 10-5"></path>
+          <path d="M2 12l10 5 10-5"></path>
+        </svg>
+        <div>
+          <strong>100% Algodão Premium</strong>
+          <span>Acabamento e bordado limpo</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <polyline points="1 4 1 10 7 10"></polyline>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+        </svg>
+        <div>
+          <strong>Primeira Troca Grátis</strong>
+          <span>Até 7 dias após o recebimento</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+          <line x1="2" y1="10" x2="22" y2="10"></line>
+        </svg>
+        <div>
+          <strong>5% OFF no Pix</strong>
+          <span>Ou até 3x sem juros no cartão</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow">CATÁLOGO FICTÍCIO DE TESTE</span>
+          <h2>Coleção ATTA</h2>
+        </div>
+        <div class="catalog-controls">
+          <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filtrar categoria">
+            <button class="pill active" data-category="todos">Todos (2)</button>
+            <button class="pill" data-category="roupas">Camisas</button>
+            <button class="pill" data-category="bones">Bonés</button>
+          </div>
+          <select class="sort-select" id="sortSelect" aria-label="Ordenar produtos">
+            <option value="featured">Destaques</option>
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid product-grid-2" id="productGrid">
+        <!-- Renderizado via app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story / About -->
+  <section class="section about-section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-copy">
+        <span class="section-eyebrow">MANIFESTO ATTA</span>
+        <h2>Básico bem feito nunca sai de moda.</h2>
+        <p>A <strong>ATTA</strong> nasceu com um propósito simples: criar acessórios e roupas masculinas/unissex com estética limpa, cores atemporais e conforto real — sem logos gigantes e sem preço inflacionado.</p>
+        <p>Começamos pelo essencial que muda qualquer visual em segundos: <strong>bonés de sarja lavada e modelagem anatômica</strong>, evoluindo para camisetas *heavyweight* e peças urbanas feitas para durar.</p>
+        <div class="about-metrics">
+          <div>
+            <strong>100%</strong>
+            <span>Algodão de alta gramatura</span>
+          </div>
+          <div>
+            <strong>Ajuste Único</strong>
+            <span>Regulador metálico discreto</span>
+          </div>
+          <div>
+            <strong>Unissex</strong>
+            <span>Design limpo e versátil</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-card">
+        <span class="about-card-tag">IDENTIDADE VISUAL & CANAIS</span>
+        <h3>Sistema de Marca ATTA</h3>
+        <div class="brand-kit-preview">
+          <div class="brand-tile light-tile" title="Monograma Oficial">
+            <img src="identidade-visual/logo-simbolo.svg" alt="Monograma ATTA" />
+            <span>Monograma</span>
+          </div>
+          <div class="brand-tile dark-tile" title="Avatar Oficial Redes">
+            <img src="identidade-visual/logo-badge.svg" alt="Selo Avatar ATTA" />
+            <span>Avatar / Tag</span>
+          </div>
+          <div class="brand-tile light-tile wide-tile" title="Assinatura Horizontal">
+            <img src="identidade-visual/logo-wordmark.svg" alt="Wordmark ATTA" />
+            <span>Assinatura Oficial</span>
+          </div>
+        </div>
+        <div class="brand-palette" aria-label="Paleta de cores ATTA">
+          <span class="palette-chip" style="--c:#111111" title="Obsidian Black #111111">#111111</span>
+          <span class="palette-chip light-chip" style="--c:#FAFAF8" title="Warm Off-White #FAFAF8">#FAFAF8</span>
+          <span class="palette-chip light-chip" style="--c:#CFC2AE" title="Sand Neutral #CFC2AE">#CFC2AE</span>
+          <span class="palette-chip" style="--c:#1D6B47" title="Emerald Accent #1D6B47">#1D6B47</span>
+        </div>
+        <ul class="channel-list">
+          <li>
+            <strong>Site Oficial</strong>
+            <span>Experiência completa, kits exclusivos e lançamentos primeiro.</span>
+          </li>
+          <li>
+            <strong>Shopee & TikTok Shop</strong>
+            <span>Envio expresso, cupons e vídeos reais de caimento.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-logo footer-logo">
+          <img src="identidade-visual/logo-wordmark-branco.svg" alt="ATTA" class="brand-logo-img footer-logo-img" />
+        </div>
+        <p class="footer-desc">Moda masculina e unissex minimalista. Peças essenciais desenhadas para o dia a dia.</p>
+        <p class="footer-demo-note">⚠️ Ambiente de protótipo com produtos e preços fictícios para validação visual da marca.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <a href="#catalogo">Coleção Completa</a>
+        <a href="#kits">Kits com Desconto</a>
+        <a href="#sobre">Sobre a ATTA</a>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <a href="#catalogo">Política de Trocas</a>
+        <a href="#catalogo">Prazos e Envio</a>
+        <a href="#catalogo">Perguntas Frequentes</a>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="#topo">Instagram • @useatta</a>
+        <a href="#topo">TikTok • @useatta</a>
+        <a href="#topo">Shopee • Loja Oficial</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 ATTA. Todos os direitos reservados.</span>
+      <span>Protótipo v1 • Atta-store</span>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeProductModal" aria-label="Fechar detalhes">✕</button>
+      <div class="modal-body" id="productModalBody">
+        <!-- Preenchido via app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Sacola de compras" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Sua Sacola (<span id="cartCountTitle">0</span>)</h3>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Fechar sacola">✕</button>
+    </div>
+
+    <div class="free-shipping-bar" id="freeShippingBar">
+      <p id="freeShippingText">Faltam <strong>R$ 149,00</strong> para Frete Grátis</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="freeShippingFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <!-- Preenchido via app.js -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">R$ 0,00</span>
+      </div>
+      <div class="cart-summary-row discount-row" id="cartAutoDiscountRow" style="display: none;">
+        <span id="cartAutoDiscountLabel">Desconto Progressivo</span>
+        <span id="cartAutoDiscountValue">- R$ 0,00</span>
+      </div>
+      <div class="cart-summary-row pix-row">
+        <span>No Pix (5% OFF)</span>
+        <strong id="cartPixTotal">R$ 0,00</strong>
+      </div>
+      <div class="cart-summary-row total-row">
+        <span>Total</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button class="btn btn-dark btn-full" id="checkoutDemoBtn">Finalizar Pedido (Simulação)</button>
+      <small class="cart-demo-hint">Modo demonstração — nenhuma cobrança real será feita.</small>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

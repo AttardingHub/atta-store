@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Selo ATTA Avatar">
+  <rect width="128" height="128" rx="28" fill="#111111"/>
+  <rect x="8" y="8" width="112" height="112" rx="22" stroke="#2D2D2A" stroke-width="1.5"/>
+  <g transform="translate(24, 18) scale(1.25)">
+    <path d="M6 54L27 10H37L58 54H48.5L32 19.5L15.5 54H6Z" fill="#FAFAF8"/>
+    <path d="M25 39H39V44.5H35V54H29V44.5H25V39Z" fill="#FAFAF8"/>
+  </g>
+  <text x="64" y="108" text-anchor="middle" fill="#CFC2AE" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="5">ATTA</text>
+</svg>

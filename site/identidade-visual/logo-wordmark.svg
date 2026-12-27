@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none" role="img" aria-label="ATTA">
+  <!-- Símbolo -->
+  <g transform="translate(0, 2) scale(0.82)">
+    <path d="M6 54L27 10H37L58 54H48.5L32 19.5L15.5 54H6Z" fill="#111111"/>
+    <path d="M25 39H39V44.5H35V54H29V44.5H25V39Z" fill="#111111"/>
+  </g>
+  <!-- Divisor sutil -->
+  <rect x="64" y="14" width="1.5" height="28" fill="#D4D3CC"/>
+  <!-- Wordmark geométrico ATTA -->
+  <g fill="#111111">
+    <!-- A -->
+    <path d="M80 42L91.5 14H97.5L109 42H103.4L100.8 35.4H88.2L85.6 42H80ZM90.1 30.6H98.9L94.5 19.4L90.1 30.6Z"/>
+    <!-- T -->
+    <path d="M114 14H139V18.8H129.2V42H123.8V18.8H114V14Z"/>
+    <!-- T -->
+    <path d="M144 14H169V18.8H159.2V42H153.8V18.8H144V14Z"/>
+    <!-- A -->
+    <path d="M174 42L185.5 14H191.5L203 42H197.4L194.8 35.4H182.2L179.6 42H174ZM184.1 30.6H192.9L188.5 19.4L184.1 30.6Z"/>
+  </g>
+</svg>
